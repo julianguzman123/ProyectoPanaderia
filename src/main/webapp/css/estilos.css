@@ -1,0 +1,121 @@
+
+/* ===== DISEÑO GENERAL ===== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #fff8ed;
+    color: #4b2e1e;
+}
+
+header {
+    background: linear-gradient(135deg, #8b4513, #c07835);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background: #5c3317;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd28a;
+}
+
+/* ===== TITULOS ===== */
+h1, h2 {
+    text-align: center;
+    color: #8b4513;
+}
+
+/* ===== FORMULARIOS ===== */
+form {
+    max-width: 550px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+}
+
+input, textarea, select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #d6b99b;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #a45b25;
+}
+
+/* ===== BOTONES ===== */
+button, input[type="submit"] {
+    background: #8b4513;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover, input[type="submit"]:hover {
+    background: #5c3317;
+}
+
+/* ===== TABLAS ===== */
+table {
+    width: 90%;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+th {
+    background: #8b4513;
+    color: white;
+    padding: 14px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ead9c8;
+}
+
+tr:hover {
+    background: #fff0dc;
+}
+
+/* ===== ENLACES Y CONTENIDO ===== */
+a {
+    color: #8b4513;
+}
+
+.contenido {
+    text-align: center;
+    padding: 30px;
+}
+
+footer {
+    background: #5c3317;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
